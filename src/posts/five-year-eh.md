@@ -14,7 +14,7 @@ It’s my five year cancer survival day today. Five years since my diagnosis in 
 
 ## Timing is everything
 
-I got my diagnosis between christmas and new year, when the hospital clinics were shut – [we had to put a light on](https://www.clearmargins.blog/posts/the-dissociates/) as we arrived before the registrar. Since my diagnosis was on this date, half of my six-monthly clinic appointments following treatment were too. This temporarily made christmas even more fraught than usual. A couple of years in, my pal suggested asking them to postpone until Jan which had not occurred to me lol. 
+I got my diagnosis between christmas and new year, when the hospital clinics were shut – [we had to figure out how to put a light on](https://www.clearmargins.blog/posts/the-dissociates/) as we arrived before the registrar. Since my diagnosis was on this date, half of my six-monthly clinic appointments following treatment were too. This temporarily made christmas even more fraught than usual. A couple of years in, my pal suggested asking them to postpone until Jan which had not occurred to me lol. 
 
 The week before the diagnosis a nurse had phoned to make the appointment. Given the timing and apparent urgency it was pretty obvious to me that it wasn’t going to be good news. We were due to host christmas day for my family so my partner wanted to cancel that, a prospect I found impossible to contemplate. That was certainly [a sign of things to come](https://www.clearmargins.blog/posts/body-says-naw/) in terms of how I approached treatment. 🥴
 
@@ -24,7 +24,7 @@ I’d been through this with family members before and knew the danger of denial
 
 In the five years that have passed I’ve been able to have many of the experiences I’d hoped I’d still get to have. A lot has changed in terms of where and how I live – I’ve had an experience of life that I probably wouldn't even have dared hoped for before I had cancer. 
 
-I don’t dread to think back on what started happening five years ago. This may sound strange, but in many ways I long to return, not to the state of my body, but to [the person I became](https://www.clearmargins.blog/posts/cancer-for-cool-weirdos/) in order to cope with it. I keep revisiting a section in the [Gabor Maté book The Myth of Normal](https://drgabormate.com/book/the-myth-of-normal/). Someone describes their cancer as "a dreadful gift" because it gave them the opportunity to prioritise their own needs for the first time, following a traumatic childhood.
+I don’t dread to think back on what started happening five years ago. This may sound strange, but in many ways I long to return, not to the state of my body, but to [the person I became](https://www.clearmargins.blog/posts/cancer-for-cool-weirdos/) in order to cope with it. I keep revisiting a section in the [Gabor Maté book The Myth of Normal](https://drgabormate.com/book/the-myth-of-normal/). Someone describes their illness as "a dreadful gift" because it gave them the opportunity to prioritise their own needs for the first time, following a traumatic childhood.
 
 Around the time I got my diagnosis I was better able to cope with my most typical causes of anguish. I was meditating a lot, and was more mindful of how short this life is. I felt less entangled in other people's drama. I haven’t quite managed to recapture that since.
 
